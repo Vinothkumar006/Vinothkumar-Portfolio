@@ -1,0 +1,704 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="Explore my personal portfolio, technical skills, projects and experience in web development and technology.">
+
+    <meta name="author" content="Vinothkumar C">
+    <meta name="theme-color" content="#080d1c">
+
+    <title>Your Name | Developer Portfolio</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+          rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            scroll-padding-top: 90px;
+        }
+
+        body {
+            font-family: 'DM Sans', sans-serif;
+            background: #080d1c;
+            color: #f5f7ff;
+            line-height: 1.7;
+        }
+
+        a {
+            color: inherit;
+            text-decoration: none;
+        }
+
+        button, input, textarea {
+            font: inherit;
+        }
+
+        .skip-link {
+            position: absolute;
+            top: -100px;
+            left: 15px;
+            background: #a5f3fc;
+            color: #080d1c;
+            padding: 12px;
+            z-index: 1000;
+        }
+
+        .skip-link:focus {
+            top: 10px;
+        }
+
+        :focus-visible {
+            outline: 3px solid #67e8f9;
+            outline-offset: 5px;
+        }
+
+        .container {
+            width: min(1100px, 90%);
+            margin: auto;
+        }
+
+        /* NAVIGATION */
+
+        header {
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            background: rgba(8, 13, 28, 0.94);
+            border-bottom: 1px solid #202a42;
+            backdrop-filter: blur(15px);
+        }
+
+        nav {
+            min-height: 75px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .logo {
+            font-family: 'Space Grotesk', sans-serif;
+            font-size: 27px;
+            font-weight: 800;
+            color: #67e8f9;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 30px;
+            list-style: none;
+        }
+
+        .nav-links a {
+            color: #c5cce0;
+            font-size: 14px;
+            transition: 0.3s;
+        }
+
+        .nav-links a:hover {
+            color: #67e8f9;
+        }
+
+        /* HERO */
+
+        .hero {
+            min-height: 85vh;
+            display: flex;
+            align-items: center;
+            padding: 80px 0;
+            background:
+                radial-gradient(ellipse at 85% 40%,
+                rgba(75, 70, 200, 0.20), transparent 40%);
+        }
+
+        .hero-content {
+            display: grid;
+            grid-template-columns: 1.3fr 0.7fr;
+            align-items: center;
+            gap: 60px;
+        }
+
+        .tag {
+            color: #67e8f9;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            font-size: 13px;
+            font-weight: 700;
+        }
+
+        h1 {
+            font-family: 'Space Grotesk', sans-serif;
+            font-size: clamp(42px, 6vw, 72px);
+            line-height: 1.12;
+            margin: 20px 0;
+        }
+
+        .gradient-text {
+            background: linear-gradient(90deg, #67e8f9, #a78bfa);
+            background-clip: text;
+            -webkit-background-clip: text;
+            color: transparent;
+        }
+
+        .hero-description {
+            max-width: 580px;
+            color: #aab5cc;
+            font-size: 17px;
+            margin-bottom: 30px;
+        }
+
+        .buttons {
+            display: flex;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 13px 25px;
+            border-radius: 8px;
+            font-weight: 700;
+            transition: 0.3s;
+        }
+
+        .primary-btn {
+            background: linear-gradient(90deg, #2563eb, #7c3aed);
+            color: white;
+        }
+
+        .secondary-btn {
+            border: 1px solid #64748b;
+            color: white;
+        }
+
+        .btn:hover {
+            transform: translateY(-4px);
+        }
+
+        /* PROFILE IMAGE */
+
+        .profile-wrapper {
+            display: flex;
+            justify-content: center;
+        }
+
+        .profile-frame {
+            width: 310px;
+            height: 370px;
+            border-radius: 45% 45% 20px 20px;
+            padding: 7px;
+            background: linear-gradient(145deg, #67e8f9, #7c3aed);
+            box-shadow: 0 0 60px rgba(103, 232, 249, 0.18);
+        }
+
+        .profile-frame img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            border-radius: inherit;
+            background: #17223a;
+        }
+
+        /* GENERAL SECTIONS */
+
+        section:not(.hero) {
+            padding: 85px 0;
+        }
+
+        .section-heading {
+            text-align: center;
+            margin-bottom: 45px;
+        }
+
+        .section-heading h2 {
+            font-family: 'Space Grotesk', sans-serif;
+            font-size: 38px;
+        }
+
+        .section-heading p {
+            color: #9ba8c0;
+            margin-top: 8px;
+        }
+
+        .about-card {
+            max-width: 850px;
+            margin: auto;
+            padding: 35px;
+            border: 1px solid #25314b;
+            border-radius: 16px;
+            background: #10182b;
+            color: #b9c3d8;
+        }
+
+        /* SKILLS AND PROJECTS */
+
+        .skills-grid, .projects-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+        }
+
+        .skill-card, .project-card {
+            background: #10182b;
+            border: 1px solid #26334d;
+            border-radius: 14px;
+            padding: 25px;
+            transition: 0.3s;
+        }
+
+        .skill-card:hover, .project-card:hover {
+            border-color: #67e8f9;
+            transform: translateY(-5px);
+        }
+
+        .skill-card h3, .project-card h3 {
+            color: #67e8f9;
+            margin-bottom: 10px;
+        }
+
+        .skill-card p, .project-card p {
+            color: #aab5cc;
+            font-size: 14px;
+        }
+
+        /* VIEW ALL SKILLS BUTTON */
+
+        .skills-button-container {
+            text-align: center;
+            margin-top: 35px;
+        }
+
+        .skills-button {
+            display: inline-block;
+            padding: 13px 30px;
+            border-radius: 8px;
+            background: linear-gradient(90deg, #2563eb, #7c3aed);
+            color: white;
+            font-weight: 700;
+            transition: 0.3s;
+        }
+
+        .skills-button:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 5px 20px rgba(103, 232, 249, 0.2);
+        }
+
+        /* CONTACT */
+
+        .contact-form {
+            max-width: 650px;
+            margin: auto;
+            padding: 30px;
+            border-radius: 16px;
+            background: #10182b;
+            border: 1px solid #26334d;
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 600;
+        }
+
+        input, textarea {
+            width: 100%;
+            padding: 13px;
+            background: #080d1c;
+            border: 1px solid #394763;
+            border-radius: 8px;
+            color: white;
+        }
+
+        textarea {
+            min-height: 130px;
+            resize: vertical;
+        }
+
+        input:focus, textarea:focus {
+            border-color: #67e8f9;
+        }
+
+        .submit-btn {
+            border: none;
+            cursor: pointer;
+            width: 100%;
+            font-weight: 700;
+        }
+
+        /* FOOTER */
+
+        footer {
+            text-align: center;
+            padding: 30px 15px;
+            border-top: 1px solid #26334d;
+            color: #9ba8c0;
+        }
+
+        .social-links {
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            margin: 15px 0;
+        }
+
+        .social-links a {
+            color: #67e8f9;
+        }
+
+        /* RESPONSIVE DESIGN */
+
+        @media (max-width: 768px) {
+            .hero-content {
+                grid-template-columns: 1fr;
+                text-align: center;
+            }
+
+            .hero-description {
+                margin-left: auto;
+                margin-right: auto;
+            }
+
+            .buttons {
+                justify-content: center;
+            }
+
+            .profile-wrapper {
+                grid-row: 1;
+            }
+
+            .profile-frame {
+                width: 230px;
+                height: 280px;
+            }
+
+            .nav-links {
+                gap: 12px;
+                font-size: 12px;
+            }
+
+            .skills-grid, .projects-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .section-heading h2 {
+                font-size: 30px;
+            }
+        }
+
+        @media (max-width: 430px) {
+            .logo {
+                font-size: 21px;
+            }
+
+            .nav-links {
+                gap: 8px;
+            }
+
+            .nav-links a {
+                font-size: 11px;
+            }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            *, *::before, *::after {
+                scroll-behavior: auto !important;
+                transition-duration: 0.01ms !important;
+                animation-duration: 0.01ms !important;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<a class="skip-link" href="#main-content">
+    Skip to main content
+</a>
+
+<header>
+    <div class="container">
+        <nav aria-label="Main navigation">
+            <a href="#home" class="logo" aria-label="Your Name home">
+                PORTFOLIO
+            </a>
+
+            <ul class="nav-links">
+                <li><a href="home.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="skills.html">Skills</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+<main id="main-content">
+
+    <!-- HOME SECTION -->
+
+    <section class="hero" id="home" aria-labelledby="hero-title">
+        <div class="container hero-content">
+
+            <div>
+                <p class="tag">Welcome to my portfolio</p>
+
+                <h1 id="hero-title">
+                    Hi, I'm <span class="gradient-text">Vinothkumar C</span>
+                    <br>
+                    Creative Developer.
+                </h1>
+
+                <p class="hero-description">
+                    I am a passionate technology enthusiast and aspiring
+                    developer who loves building creative digital
+                    experiences and solving real-world problems through
+                    technology.
+                </p>
+
+                <div class="buttons">
+                    <a href="#projects" class="btn primary-btn">
+                        Explore My Work →
+                    </a>
+
+                    <a href="#contact" class="btn secondary-btn">
+                        Contact Me
+                    </a>
+                </div>
+            </div>
+
+            <div class="profile-wrapper">
+                <div class="profile-frame">
+                    <img src="images/profile.jpeg"
+                         alt="Portrait of Your Name">
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ABOUT SECTION -->
+
+    
+<!-- ABOUT SECTION -->
+
+<section id="about" aria-labelledby="about-title">
+    <div class="container">
+
+        <div class="section-heading">
+            <h2 id="about-title">About Me</h2>
+            <p>A curious mind, a creative thinker, and a passionate learner.</p>
+        </div>
+
+        <article class="about-card">
+
+            <p>
+                Hey there! I'm <strong>Vinothkumar C</strong>, an
+                Electronics and Communication Engineering student
+                with a strong curiosity for technology, innovation,
+                and creative problem-solving.
+            </p>
+
+            <br>
+
+            <p>
+                I'm someone who loves asking <strong>"What if?"</strong>
+                and exploring <strong>"How does it work?"</strong>.
+                Whether it's writing code, experimenting with new
+                technologies, or building something from scratch,
+                I enjoy turning ideas into practical solutions.
+            </p>
+
+            <br>
+
+            <p>
+                My interests include <strong>Artificial Intelligence,
+                Web Development, Machine Learning, Automation, and
+                Embedded Systems</strong>. I enjoy exploring both
+                software and hardware, discovering how different
+                technologies can work together to solve real-world
+                challenges.
+            </p>
+
+            <br>
+
+            <p>
+                From developing intelligent industrial solutions
+                to exploring smart systems and interactive dashboards,
+                I believe every project is an opportunity to learn,
+                experiment, and create something meaningful.
+            </p>
+
+            <br>
+
+            <p>
+                Beyond technology, I'm a person who enjoys learning
+                continuously, thinking creatively, and challenging
+                myself to step outside my comfort zone.
+                I don't just want to use technology —
+                <strong>I want to understand it, build with it,
+                and make a difference through it.</strong>
+            </p>
+
+            <div class="about-interests">
+                <span>🚀 Always Exploring</span>
+                <span>💡 Creative Thinking</span>
+                <span>🤖 AI Enthusiast</span>
+                <span>⚡ Problem Solver</span>
+            </div>
+
+        </article>
+
+    </div>
+</section>
+
+
+    <!-- SKILLS SECTION -->
+
+    <section id="skills" aria-labelledby="skills-title">
+        <div class="container">
+
+            <div class="section-heading">
+                <h2 id="skills-title">My Skills</h2>
+                <p>Technologies I work with.</p>
+            </div>
+
+            <div class="skills-grid">
+
+                <article class="skill-card">
+                    <h3>HTML5</h3>
+                    <p>Building structured and semantic web pages.</p>
+                </article>
+
+                <article class="skill-card">
+                    <h3>CSS3</h3>
+                    <p>Creating responsive and attractive interfaces.</p>
+                </article>
+
+                <article class="skill-card">
+                    <h3>JavaScript</h3>
+                    <p>Developing interactive website experiences.</p>
+                </article>
+
+                <article class="skill-card">
+                    <h3>Python</h3>
+                    <p>Programming and developing logical solutions.</p>
+                </article>
+
+                <article class="skill-card">
+                    <h3>Java</h3>
+                    <p>Understanding object-oriented programming.</p>
+                </article>
+
+                <article class="skill-card">
+                    <h3>UI / UX</h3>
+                    <p>Designing user-friendly digital experiences.</p>
+                </article>
+
+            </div>
+
+            <!-- VIEW ALL SKILLS BUTTON -->
+
+            <div class="skills-button-container">
+                <a href="skills.html" class="skills-button">
+                    View All Skills →
+                </a>
+            </div>
+
+        </div>
+    </section>
+
+   
+
+    <!-- CONTACT SECTION -->
+
+    <section id="contact" aria-labelledby="contact-title">
+        <div class="container">
+
+            <div class="section-heading">
+                <h2 id="contact-title">Let's Connect</h2>
+                <p>Have an idea? Let's discuss it.</p>
+            </div>
+
+            <form class="contact-form"
+                  action="#"
+                  method="post"
+                  aria-label="Contact form">
+
+                <div class="form-group">
+                    <label for="name">Your Name</label>
+                    <input type="text"
+                           id="name"
+                           name="name"
+                           autocomplete="name"
+                           required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input type="email"
+                           id="email"
+                           name="email"
+                           autocomplete="email"
+                           required>
+                </div>
+
+                <div class="form-group">
+                    <label for="message">Your Message</label>
+                    <textarea id="message"
+                              name="message"
+                              required></textarea>
+                </div>
+
+                <button type="submit"
+                        class="btn primary-btn submit-btn">
+                    Send Message
+                </button>
+
+            </form>
+        </div>
+    </section>
+
+</main>
+
+<footer>
+    <div class="container">
+
+        <p>Let's connect and create something amazing.</p>
+
+        <div class="social-links">
+            <a href="https://github.com/"
+               target="_blank"
+               rel="noopener noreferrer"
+               aria-label="GitHub">GitHub</a>
+
+            <a href="https://linkedin.com/"
+               target="_blank"
+               rel="noopener noreferrer"
+               aria-label="LinkedIn">LinkedIn</a>
+        </div>
+
+        <p>© 2026 Your Name. All rights reserved.</p>
+
+    </div>
+</footer>
+
+</body>
+</html>

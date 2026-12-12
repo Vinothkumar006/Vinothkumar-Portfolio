@@ -1,0 +1,639 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="Contact Vinothkumar C for collaborations, opportunities, innovative projects and technology discussions.">
+
+    <meta name="author" content="Vinothkumar C">
+    <meta name="theme-color" content="#080d1c">
+
+    <title>Contact Me | Vinothkumar C</title>
+
+    <!-- GOOGLE FONTS -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+          rel="stylesheet">
+
+    <style>
+
+        /* GENERAL STYLING */
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'DM Sans', sans-serif;
+            background: #080d1c;
+            color: #f5f7ff;
+            line-height: 1.7;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        .container {
+            width: min(1100px, 90%);
+            margin: auto;
+        }
+
+        /* NAVIGATION */
+
+        header {
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            background: rgba(8, 13, 28, 0.95);
+            border-bottom: 1px solid #202a42;
+            backdrop-filter: blur(15px);
+        }
+
+        nav {
+            min-height: 75px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .logo {
+            font-family: 'Space Grotesk', sans-serif;
+            font-size: 27px;
+            font-weight: 800;
+            color: #67e8f9;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 30px;
+            list-style: none;
+        }
+
+        .nav-links a {
+            color: #c5cce0;
+            font-size: 14px;
+            transition: 0.3s;
+        }
+
+        .nav-links a:hover,
+        .nav-links a.active {
+            color: #67e8f9;
+        }
+
+        /* CONTACT HERO */
+
+        .contact-hero {
+            text-align: center;
+            padding: 75px 0 45px;
+            background:
+                radial-gradient(ellipse at 50% 0%,
+                rgba(75, 70, 200, 0.20), transparent 55%);
+        }
+
+        .tag {
+            color: #67e8f9;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            font-size: 13px;
+            font-weight: 700;
+        }
+
+        .contact-hero h1 {
+            font-family: 'Space Grotesk', sans-serif;
+            font-size: clamp(38px, 6vw, 60px);
+            margin: 15px 0;
+        }
+
+        .gradient-text {
+            background: linear-gradient(90deg, #67e8f9, #a78bfa);
+            background-clip: text;
+            -webkit-background-clip: text;
+            color: transparent;
+        }
+
+        .contact-hero p {
+            color: #aab5cc;
+            max-width: 650px;
+            margin: auto;
+        }
+
+        /* CONTACT LAYOUT */
+
+        .contact-section {
+            padding: 40px 0 90px;
+        }
+
+        .contact-wrapper {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 45px;
+            align-items: start;
+        }
+
+        /* LEFT SIDE INFORMATION */
+
+        .contact-info h2 {
+            font-family: 'Space Grotesk', sans-serif;
+            font-size: 28px;
+            color: #67e8f9;
+            margin-bottom: 15px;
+        }
+
+        .contact-description {
+            color: #aab5cc;
+            line-height: 1.9;
+            margin-bottom: 30px;
+        }
+
+        .contact-details {
+            display: flex;
+            flex-direction: column;
+            gap: 22px;
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+        }
+
+        .contact-icon {
+            width: 50px;
+            height: 50px;
+            flex-shrink: 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 12px;
+            background: #17243c;
+            color: #67e8f9;
+            font-size: 22px;
+            border: 1px solid #334765;
+        }
+
+        .contact-item h3 {
+            color: white;
+            font-size: 16px;
+            margin-bottom: 3px;
+        }
+
+        .contact-item a {
+            color: #67e8f9;
+            font-size: 14px;
+            word-break: break-word;
+        }
+
+        .contact-item a:hover {
+            color: #a78bfa;
+        }
+
+        /* EXTRA MESSAGE */
+
+        .contact-message {
+            display: flex;
+            gap: 12px;
+            align-items: center;
+            padding: 20px;
+            margin-top: 35px;
+            background: #121d35;
+            border: 1px solid #334765;
+            border-radius: 12px;
+            color: #b9c3d8;
+        }
+
+        .contact-message span {
+            font-size: 25px;
+        }
+
+        /* CONTACT FORM */
+
+        .contact-form {
+            width: 100%;
+            padding: 30px;
+            border-radius: 16px;
+            background: #10182b;
+            border: 1px solid #26334d;
+            box-shadow: 0 10px 35px rgba(0, 0, 0, 0.2);
+        }
+
+        .contact-form h2 {
+            font-family: 'Space Grotesk', sans-serif;
+            font-size: 25px;
+            color: #67e8f9;
+            margin-bottom: 8px;
+        }
+
+        .form-description {
+            color: #9ba8c0;
+            font-size: 14px;
+            margin-bottom: 25px;
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        .form-group label {
+            display: block;
+            color: #e2e8f0;
+            margin-bottom: 8px;
+            font-weight: 600;
+        }
+
+        .contact-form input,
+        .contact-form textarea {
+            width: 100%;
+            padding: 13px 15px;
+            background: #080d1c;
+            border: 1px solid #394763;
+            border-radius: 8px;
+            color: white;
+            font-family: inherit;
+            font-size: 14px;
+            outline: none;
+            transition: 0.3s;
+        }
+
+        .contact-form input:focus,
+        .contact-form textarea:focus {
+            border-color: #67e8f9;
+            box-shadow: 0 0 10px rgba(103, 232, 249, 0.12);
+        }
+
+        .contact-form input::placeholder,
+        .contact-form textarea::placeholder {
+            color: #718096;
+        }
+
+        .contact-form textarea {
+            min-height: 140px;
+            resize: vertical;
+        }
+
+        /* SUBMIT BUTTON */
+
+        .submit-btn {
+            width: 100%;
+            padding: 14px;
+            border: none;
+            border-radius: 8px;
+            background: linear-gradient(90deg, #2563eb, #7c3aed);
+            color: white;
+            font-size: 15px;
+            font-weight: 700;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .submit-btn:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 5px 20px rgba(103, 232, 249, 0.2);
+        }
+
+        /* FOOTER */
+
+        footer {
+            text-align: center;
+            padding: 30px 15px;
+            border-top: 1px solid #26334d;
+            color: #9ba8c0;
+        }
+
+        .social-links {
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            margin: 15px 0;
+        }
+
+        .social-links a {
+            color: #67e8f9;
+            transition: 0.3s;
+        }
+
+        .social-links a:hover {
+            color: #a78bfa;
+        }
+
+        /* RESPONSIVE DESIGN */
+
+        @media (max-width: 768px) {
+
+            .contact-wrapper {
+                grid-template-columns: 1fr;
+                gap: 35px;
+            }
+
+            .nav-links {
+                gap: 12px;
+            }
+
+            .nav-links a {
+                font-size: 12px;
+            }
+
+            .contact-info h2 {
+                font-size: 24px;
+            }
+
+            .contact-form {
+                padding: 22px;
+            }
+        }
+
+        @media (max-width: 430px) {
+
+            .logo {
+                font-size: 21px;
+            }
+
+            .nav-links {
+                gap: 8px;
+            }
+
+            .nav-links a {
+                font-size: 11px;
+            }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            *,
+            *::before,
+            *::after {
+                scroll-behavior: auto !important;
+                transition-duration: 0.01ms !important;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- NAVIGATION -->
+
+    <header>
+        <div class="container">
+
+            <nav aria-label="Main navigation">
+
+                <a href="index.html" class="logo">VK.</a>
+
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="skills.html">Skills</a></li>
+                    <li><a href="projects.html">Projects</a></li>
+                    <li><a href="contact.html" class="active">Contact</a></li>
+                </ul>
+
+            </nav>
+
+        </div>
+    </header>
+
+
+    <!-- CONTACT HERO -->
+
+    <section class="contact-hero">
+
+        <div class="container">
+
+            <p class="tag">GET IN TOUCH</p>
+
+            <h1>
+                Let's <span class="gradient-text">Connect</span>
+            </h1>
+
+            <p>
+                Have an idea, opportunity, or interesting project?
+                I'm always excited to connect, collaborate,
+                and create something meaningful together.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- CONTACT SECTION -->
+
+    <main class="contact-section">
+
+        <div class="container">
+
+            <div class="contact-wrapper">
+
+                <!-- CONTACT INFORMATION -->
+
+                <div class="contact-info">
+
+                    <h2>Let's Talk About Something Great!</h2>
+
+                    <p class="contact-description">
+                        Hey! I'm Vinothkumar C, an Electronics and
+                        Communication Engineering student passionate
+                        about technology, innovation, AI, and creative
+                        problem-solving.
+
+                        I'm always interested in exploring new ideas,
+                        collaborating on projects, and connecting with
+                        people who share a passion for technology.
+
+                        Feel free to reach out!
+                    </p>
+
+                    <div class="contact-details">
+
+                        <!-- LINKEDIN -->
+
+                        <div class="contact-item">
+
+                            <div class="contact-icon">💼</div>
+
+                            <div>
+                                <h3>LinkedIn</h3>
+
+                                <a href="https://www.linkedin.com/in/vinothkumar-chinnasami-269162358"
+                                   target="_blank"
+                                   rel="noopener noreferrer">
+                                    Connect with me
+                                </a>
+                            </div>
+
+                        </div>
+
+
+                        <!-- GITHUB -->
+
+                        <div class="contact-item">
+
+                            <div class="contact-icon">💻</div>
+
+                            <div>
+                                <h3>GitHub</h3>
+
+                                <a href="https://github.com/Vinothkumar006"
+                                   target="_blank"
+                                   rel="noopener noreferrer">
+                                    Explore my projects
+                                </a>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- EXTRA MESSAGE -->
+
+                    <div class="contact-message">
+
+                        <span>✨</span>
+
+                        <p>
+                            Great things happen when curious minds
+                            connect. Let's create something meaningful!
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <!-- CONTACT FORM -->
+
+                <form class="contact-form"
+                      action="https://formsubmit.co/vinothchinnasami@gmail.com"
+                      method="POST">
+
+                    <h2>Send Me a Message</h2>
+
+                    <p class="form-description">
+                        Have something in mind? Write to me below.
+                    </p>
+
+                    <!-- EMAIL SUBJECT -->
+
+                    <input type="hidden"
+                           name="_subject"
+                           value="New Message from Vinothkumar's Portfolio">
+
+                    <!-- DISABLE CAPTCHA -->
+
+                    <input type="hidden"
+                           name="_captcha"
+                           value="false">
+
+                    <div class="form-group">
+
+                        <label for="name">Your Name</label>
+
+                        <input type="text"
+                               id="name"
+                               name="name"
+                               placeholder="Enter your name"
+                               autocomplete="name"
+                               required>
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="email">Email Address</label>
+
+                        <input type="email"
+                               id="email"
+                               name="email"
+                               placeholder="Enter your email"
+                               autocomplete="email"
+                               required>
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="subject">Subject</label>
+
+                        <input type="text"
+                               id="subject"
+                               name="subject"
+                               placeholder="What is this about?"
+                               required>
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="message">Your Message</label>
+
+                        <textarea id="message"
+                                  name="message"
+                                  placeholder="Write your message here..."
+                                  required></textarea>
+
+                    </div>
+
+
+                    <button type="submit" class="submit-btn">
+                        Send Message →
+                    </button>
+
+                </form>
+
+            </div>
+
+        </div>
+
+    </main>
+
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <div class="container">
+
+            <p>Let's connect and create something amazing.</p>
+
+            <div class="social-links">
+
+                <a href="https://github.com/Vinothkumar006"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    GitHub
+                </a>
+
+                <a href="https://www.linkedin.com/in/vinothkumar-chinnasami-269162358"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    LinkedIn
+                </a>
+
+            </div>
+
+            <p>© 2026 Vinothkumar C. All rights reserved.</p>
+
+        </div>
+
+    </footer>
+
+</body>
+</html>
+```

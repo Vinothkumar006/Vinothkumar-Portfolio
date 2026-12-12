@@ -1,0 +1,666 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Explore the technical skills of Vinothkumar C in programming, full-stack development, AI, machine learning and IoT.">
+    <meta name="author" content="Vinothkumar C">
+    <meta name="theme-color" content="#080d1c">
+
+    <title>My Skills | Vinothkumar C</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background: #080d1c;
+            color: #f5f7ff;
+            font-family: 'DM Sans', sans-serif;
+            line-height: 1.7;
+        }
+
+        a {
+            color: inherit;
+            text-decoration: none;
+        }
+
+        :focus-visible {
+            outline: 3px solid #67e8f9;
+            outline-offset: 5px;
+        }
+
+        .container {
+            width: min(1120px, 90%);
+            margin: auto;
+        }
+
+        .gradient-text {
+            background: linear-gradient(90deg, #67e8f9, #a78bfa);
+            background-clip: text;
+            -webkit-background-clip: text;
+            color: transparent;
+        }
+
+        /* NAVIGATION */
+
+        header {
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            background: rgba(8, 13, 28, 0.95);
+            border-bottom: 1px solid #26334d;
+            backdrop-filter: blur(15px);
+        }
+
+        nav {
+            min-height: 76px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-family: 'Space Grotesk', sans-serif;
+            font-size: 27px;
+            font-weight: 800;
+            color: #67e8f9;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 27px;
+            list-style: none;
+        }
+
+        .nav-links a {
+            color: #bdc8dd;
+            font-size: 14px;
+            transition: 0.3s;
+        }
+
+        .nav-links a:hover,
+        .nav-links a[aria-current="page"] {
+            color: #67e8f9;
+        }
+
+        /* HERO */
+
+        .hero {
+            padding: 100px 0 65px;
+            background:
+                radial-gradient(
+                    circle at 85% 20%,
+                    rgba(124, 58, 237, 0.18),
+                    transparent 40%
+                );
+        }
+
+        .tag {
+            color: #67e8f9;
+            font-size: 13px;
+            font-weight: 700;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+        }
+
+        h1, h2, h3 {
+            font-family: 'Space Grotesk', sans-serif;
+        }
+
+        .hero h1 {
+            font-size: clamp(42px, 6vw, 68px);
+            line-height: 1.2;
+            margin: 20px 0;
+        }
+
+        .hero p {
+            color: #aab5cc;
+            max-width: 720px;
+            font-size: 17px;
+        }
+
+        /* SKILLS SECTION */
+
+        .skills-section {
+            padding: 55px 0 90px;
+        }
+
+        .section-heading {
+            text-align: center;
+            margin-bottom: 45px;
+        }
+
+        .section-heading h2 {
+            font-size: 35px;
+            margin-top: 10px;
+        }
+
+        .section-heading p {
+            color: #9ba8c0;
+            margin-top: 8px;
+        }
+
+        /* SKILL GRID */
+
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 22px;
+        }
+
+        .skill-card {
+            position: relative;
+            overflow: hidden;
+            padding: 28px;
+            border: 1px solid #293751;
+            border-radius: 17px;
+            background: linear-gradient(145deg, #10182b, #111c34);
+            transition: 0.3s;
+        }
+
+        .skill-card::before {
+            content: "";
+            position: absolute;
+            width: 100px;
+            height: 100px;
+            right: -40px;
+            top: -40px;
+            border-radius: 50%;
+            background: rgba(103, 232, 249, 0.06);
+        }
+
+        .skill-card:hover {
+            transform: translateY(-7px);
+            border-color: #67e8f9;
+            box-shadow: 0 12px 35px rgba(0,0,0,0.25);
+        }
+
+        .skill-icon {
+            font-size: 34px;
+            margin-bottom: 15px;
+        }
+
+        .skill-card h3 {
+            color: #67e8f9;
+            font-size: 20px;
+            margin-bottom: 10px;
+        }
+
+        .skill-card p {
+            color: #9ba8c0;
+            font-size: 14px;
+            min-height: 48px;
+            margin-bottom: 20px;
+        }
+
+        /* SKILL TAGS */
+
+        .skill-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 9px;
+        }
+
+        .skill-tags span {
+            font-size: 12px;
+            color: #d5e6fa;
+            background: #1c2942;
+            border: 1px solid #344665;
+            padding: 7px 12px;
+            border-radius: 7px;
+            transition: 0.3s;
+        }
+
+        .skill-tags span:hover {
+            color: #67e8f9;
+            border-color: #67e8f9;
+        }
+
+        /* SPECIALIZATION */
+
+        .special-section {
+            padding: 75px 0;
+            background: rgba(16, 24, 43, 0.5);
+        }
+
+        .special-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+        }
+
+        .special-card {
+            text-align: center;
+            padding: 30px 20px;
+            background: #10182b;
+            border: 1px solid #293751;
+            border-radius: 15px;
+            transition: 0.3s;
+        }
+
+        .special-card:hover {
+            transform: translateY(-6px);
+            border-color: #a78bfa;
+        }
+
+        .special-card .icon {
+            font-size: 38px;
+            margin-bottom: 12px;
+        }
+
+        .special-card h3 {
+            color: #67e8f9;
+            margin-bottom: 10px;
+        }
+
+        .special-card p {
+            color: #aab5cc;
+            font-size: 14px;
+        }
+
+        /* TOOLS */
+
+        .tools-section {
+            padding: 80px 0;
+        }
+
+        .tools-list {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 15px;
+        }
+
+        .tool {
+            padding: 13px 23px;
+            border: 1px solid #34425e;
+            border-radius: 30px;
+            background: #10182b;
+            color: #c9d7ec;
+            font-size: 14px;
+            transition: 0.3s;
+        }
+
+        .tool:hover {
+            color: #67e8f9;
+            border-color: #67e8f9;
+            transform: translateY(-3px);
+        }
+
+        /* BOTTOM CTA */
+
+        .cta {
+            padding: 40px;
+            text-align: center;
+            border: 1px solid #34425e;
+            border-radius: 18px;
+            background: linear-gradient(
+                135deg,
+                rgba(37, 99, 235, 0.13),
+                rgba(124, 58, 237, 0.15)
+            );
+        }
+
+        .cta h2 {
+            font-size: 30px;
+            margin-bottom: 12px;
+        }
+
+        .cta p {
+            color: #aab5cc;
+            margin-bottom: 22px;
+        }
+
+        .cta a {
+            display: inline-block;
+            padding: 12px 25px;
+            border-radius: 8px;
+            background: linear-gradient(90deg,#2563eb,#7c3aed);
+            font-weight: 700;
+            transition: 0.3s;
+        }
+
+        .cta a:hover {
+            transform: translateY(-4px);
+        }
+
+        /* FOOTER */
+
+        footer {
+            margin-top: 80px;
+            padding: 30px;
+            text-align: center;
+            border-top: 1px solid #293751;
+            color: #9ba8c0;
+        }
+
+        footer a {
+            color: #67e8f9;
+        }
+
+        /* RESPONSIVE */
+
+        @media(max-width: 850px) {
+            .skills-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .special-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        @media(max-width: 600px) {
+            nav {
+                flex-direction: column;
+                padding: 15px 0;
+                gap: 12px;
+            }
+
+            .nav-links {
+                flex-wrap: wrap;
+                justify-content: center;
+                gap: 12px;
+            }
+
+            .nav-links a {
+                font-size: 12px;
+            }
+
+            .skills-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .hero {
+                padding-top: 65px;
+            }
+
+            .section-heading h2 {
+                font-size: 29px;
+            }
+
+            .cta {
+                padding: 25px;
+            }
+        }
+
+        @media(prefers-reduced-motion: reduce) {
+            html {
+                scroll-behavior: auto;
+            }
+
+            *, *::before, *::after {
+                transition-duration: 0.01ms !important;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <div class="container">
+        <nav aria-label="Main navigation"><li>
+
+            
+
+            <ul class="nav-links">
+                
+                    <a href="skills.html">Skills</a>
+                </li>
+                <li><a href="projects.html">Projects</a></li>
+                
+            </ul>
+
+        </nav>
+    </div>
+</header>
+
+<main>
+
+    <section class="hero">
+        <div class="container">
+            <span class="tag">My Technical Expertise</span>
+
+            <h1>
+                Skills That Turn
+                <span class="gradient-text">Ideas Into Reality.</span>
+            </h1>
+
+            <p>
+                My technical journey is driven by curiosity,
+                continuous learning and practical development.
+                Explore the technologies, tools and technical
+                areas I work with.
+            </p>
+        </div>
+    </section>
+
+    <section class="skills-section">
+        <div class="container">
+
+            <div class="section-heading">
+                <span class="tag">What I Know</span>
+
+                <h2>
+                    My Technical
+                    <span class="gradient-text">Skills</span>
+                </h2>
+
+                <p>
+                    A collection of technologies across
+                    software, AI and electronics.
+                </p>
+            </div>
+
+            <div class="skills-grid">
+
+                <article class="skill-card">
+                    <div class="skill-icon" aria-hidden="true">💻</div>
+                    <h3>Programming Languages</h3>
+                    <p>Writing logical programs and developing solutions using programming languages.</p>
+                    <div class="skill-tags">
+                        <span>Java</span>
+                        <span>Python</span>
+                        <span>JavaScript</span>
+                    </div>
+                </article>
+
+                <article class="skill-card">
+                    <div class="skill-icon" aria-hidden="true">🎨</div>
+                    <h3>Frontend Development</h3>
+                    <p>Creating interactive, responsive and user-friendly web interfaces.</p>
+                    <div class="skill-tags">
+                        <span>HTML5</span>
+                        <span>CSS3</span>
+                        <span>React.js</span>
+                        <span>Responsive Design</span>
+                        <span>Dashboard Development</span>
+                    </div>
+                </article>
+
+                <article class="skill-card">
+                    <div class="skill-icon" aria-hidden="true">⚙️</div>
+                    <h3>Backend Development</h3>
+                    <p>Developing server-side applications and connecting frontend with backend.</p>
+                    <div class="skill-tags">
+                        <span>Python FastAPI</span>
+                        <span>REST APIs</span>
+                        <span>Backend Integration</span>
+                        <span>API Communication</span>
+                    </div>
+                </article>
+
+                <article class="skill-card">
+                    <div class="skill-icon" aria-hidden="true">🤖</div>
+                    <h3>AI & Machine Learning</h3>
+                    <p>Exploring intelligent systems, predictive models and data-driven decision-making.</p>
+                    <div class="skill-tags">
+                        <span>Scikit-learn</span>
+                        <span>XGBoost</span>
+                        <span>Predictive Analytics</span>
+                        <span>Anomaly Detection</span>
+                        <span>Data Analysis</span>
+                    </div>
+                </article>
+
+                <article class="skill-card">
+                    <div class="skill-icon" aria-hidden="true">📡</div>
+                    <h3>IoT & Embedded Systems</h3>
+                    <p>Working with microcontrollers, sensors and communication technologies for smart applications.</p>
+                    <div class="skill-tags">
+                        <span>ESP32</span>
+                        <span>Arduino</span>
+                        <span>MQTT</span>
+                        <span>LoRa</span>
+                        <span>Sensor Integration</span>
+                    </div>
+                </article>
+
+                <article class="skill-card">
+                    <div class="skill-icon" aria-hidden="true">🗄️</div>
+                    <h3>Database & Analytics</h3>
+                    <p>Managing data, building dashboards and presenting useful analytical insights.</p>
+                    <div class="skill-tags">
+                        <span>MongoDB</span>
+                        <span>Power BI</span>
+                        <span>Streamlit</span>
+                        <span>Data Visualization</span>
+                        <span>Data Management</span>
+                    </div>
+                </article>
+
+            </div>
+        </div>
+    </section>
+
+    <section class="special-section">
+        <div class="container">
+
+            <div class="section-heading">
+                <span class="tag">My Core Areas</span>
+
+                <h2>
+                    Areas of
+                    <span class="gradient-text">Specialization</span>
+                </h2>
+
+                <p>
+                    The three major domains that shape my
+                    technical development journey.
+                </p>
+            </div>
+
+            <div class="special-grid">
+
+                <article class="special-card">
+                    <div class="icon" aria-hidden="true">🌐</div>
+                    <h3>Full-Stack Development</h3>
+                    <p>
+                        Developing complete web applications with interactive frontend interfaces,
+                        backend services and database integration.
+                    </p>
+                </article>
+
+                <article class="special-card">
+                    <div class="icon" aria-hidden="true">🧠</div>
+                    <h3>AI & Intelligent Systems</h3>
+                    <p>
+                        Exploring predictive analytics, machine learning and intelligent
+                        multi-agent solutions for practical real-world challenges.
+                    </p>
+                </article>
+
+                <article class="special-card">
+                    <div class="icon" aria-hidden="true">🔌</div>
+                    <h3>IoT & Smart Systems</h3>
+                    <p>
+                        Connecting hardware, sensors and software to build smart monitoring
+                        and automation applications.
+                    </p>
+                </article>
+
+            </div>
+        </div>
+    </section>
+
+    <section class="tools-section">
+        <div class="container">
+
+            <div class="section-heading">
+                <span class="tag">My Workspace</span>
+
+                <h2>
+                    Tools & <span class="gradient-text">Platforms</span>
+                </h2>
+
+                <p>
+                    Tools I use in my development and project workflow.
+                </p>
+            </div>
+
+            <div class="tools-list">
+                <span class="tool">GitHub</span>
+                <span class="tool">Visual Studio Code</span>
+                <span class="tool">Antigravity</span>
+                <span class="tool">Power BI</span>
+                <span class="tool">Streamlit</span>
+                <span class="tool">MongoDB</span>
+                <span class="tool">Arduino</span>
+                <span class="tool">ESP32</span>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- CTA: UPDATED TO OPEN projects.html -->
+
+    <section class="container">
+        <div class="cta">
+
+            <h2>
+                Skills Become Stronger
+                <span class="gradient-text">Through Projects.</span>
+            </h2>
+
+            <p>
+                I believe practical implementation is the
+                best way to transform technical knowledge
+                into meaningful experience.
+            </p>
+
+            <a href="./projects.html">
+                Explore My Projects →
+            </a>
+
+        </div>
+    </section>
+
+</main>
+
+<footer>
+    <p>
+        Designed & Developed by
+        <a href="index.html">Vinothkumar C</a>
+    </p>
+
+    <p>© 2026 All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>

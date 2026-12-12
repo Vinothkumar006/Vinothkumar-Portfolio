@@ -1,0 +1,1524 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<meta name="description" content="Explore the software development, AI, machine learning, IoT and data analytics projects developed by Vinothkumar C.">
+
+<meta name="author" content="Vinothkumar C">
+<meta name="theme-color" content="#080d1c">
+
+<title>My Projects | Vinothkumar C</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 100px;
+}
+
+body {
+    background: #080d1c;
+    color: #f5f7ff;
+    font-family: 'DM Sans', sans-serif;
+    line-height: 1.7;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+button {
+    font: inherit;
+}
+
+:focus-visible {
+    outline: 3px solid #67e8f9;
+    outline-offset: 5px;
+}
+
+.container {
+    width: min(1120px, 90%);
+    margin: auto;
+}
+
+.gradient-text {
+    background: linear-gradient(90deg, #67e8f9, #a78bfa);
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+}
+
+/* NAVIGATION */
+
+header {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: rgba(8, 13, 28, 0.95);
+    border-bottom: 1px solid #26334d;
+    backdrop-filter: blur(15px);
+}
+
+nav {
+    min-height: 76px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 27px;
+    font-weight: 800;
+    color: #67e8f9;
+}
+
+.nav-links {
+    display: flex;
+    gap: 27px;
+    list-style: none;
+}
+
+.nav-links a {
+    color: #bdc8dd;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.nav-links a:hover,
+.nav-links a[aria-current="page"] {
+    color: #67e8f9;
+}
+
+/* HERO */
+
+.hero {
+    padding: 100px 0 75px;
+    background:
+        radial-gradient(
+            circle at 85% 25%,
+            rgba(124, 58, 237, 0.18),
+            transparent 40%
+        );
+}
+
+.tag {
+    color: #67e8f9;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+}
+
+.hero h1 {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: clamp(42px, 6vw, 68px);
+    line-height: 1.2;
+    margin: 20px 0;
+}
+
+.hero p {
+    max-width: 750px;
+    color: #aab5cc;
+    font-size: 17px;
+}
+
+/* PROJECT SUMMARY */
+
+.summary {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+    margin-top: 40px;
+}
+
+.summary-card {
+    padding: 23px;
+    border: 1px solid #293751;
+    background: #10182b;
+    border-radius: 13px;
+}
+
+.summary-card h2 {
+    color: #67e8f9;
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 29px;
+}
+
+.summary-card p {
+    color: #9ba8c0;
+    font-size: 13px;
+}
+
+/* SECTION */
+
+.projects-section {
+    padding: 75px 0;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.section-heading h2 {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 36px;
+    margin-top: 10px;
+}
+
+.section-heading p {
+    color: #9ba8c0;
+    margin-top: 8px;
+}
+
+/* PROJECT CARD */
+
+.project-card {
+    margin-bottom: 32px;
+    overflow: hidden;
+    background: linear-gradient(
+        135deg,
+        #10182b,
+        #111c34
+    );
+    border: 1px solid #293751;
+    border-radius: 18px;
+    transition: 0.3s;
+}
+
+.project-card:hover {
+    border-color: #67e8f9;
+    transform: translateY(-4px);
+}
+
+.project-top {
+    padding: 30px 32px 20px;
+    border-bottom: 1px solid #293751;
+}
+
+.project-number {
+    color: #67e8f9;
+    font-size: 13px;
+    letter-spacing: 2px;
+    font-weight: 700;
+}
+
+.project-top h2 {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 29px;
+    margin: 12px 0 5px;
+}
+
+.project-type {
+    color: #a78bfa;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.project-body {
+    padding: 28px 32px 32px;
+}
+
+.project-description {
+    color: #b7c3d8;
+    margin-bottom: 25px;
+}
+
+.details-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+}
+
+.detail-box h3 {
+    color: #67e8f9;
+    font-size: 17px;
+    margin-bottom: 12px;
+}
+
+.detail-box p {
+    color: #aab5cc;
+    font-size: 14px;
+}
+
+.detail-box ul {
+    padding-left: 20px;
+    color: #aab5cc;
+    font-size: 14px;
+}
+
+.detail-box li {
+    padding: 4px 0;
+}
+
+.experience {
+    margin-top: 25px;
+    padding: 20px;
+    background: #17243b;
+    border-left: 3px solid #67e8f9;
+    border-radius: 8px;
+}
+
+.experience h3 {
+    color: #67e8f9;
+    margin-bottom: 7px;
+    font-size: 16px;
+}
+
+.experience p {
+    color: #c1cbe0;
+    font-size: 14px;
+}
+
+/* TECHNOLOGY TAGS */
+
+.tech-stack {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 9px;
+    margin-top: 25px;
+}
+
+.tech-stack span {
+    color: #67e8f9;
+    background: #1b2a43;
+    border: 1px solid #354967;
+    padding: 7px 13px;
+    border-radius: 20px;
+    font-size: 12px;
+}
+
+/* STATUS */
+
+.status {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    color: #c4b5fd;
+    background: #282044;
+}
+
+/* CAREER EXPERIENCE */
+
+.experience-section {
+    padding: 75px 0;
+    background: rgba(16, 24, 43, 0.5);
+}
+
+.experience-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.experience-card {
+    padding: 28px;
+    background: #10182b;
+    border: 1px solid #293751;
+    border-radius: 14px;
+}
+
+.experience-card h3 {
+    color: #67e8f9;
+    margin-bottom: 12px;
+}
+
+.experience-card p {
+    color: #aab5cc;
+    font-size: 14px;
+}
+
+/* FINAL CTA */
+
+.cta {
+    margin: 75px auto;
+    padding: 45px 25px;
+    text-align: center;
+    border: 1px solid #34425e;
+    border-radius: 18px;
+    background: linear-gradient(
+        135deg,
+        rgba(37, 99, 235, 0.13),
+        rgba(124, 58, 237, 0.15)
+    );
+}
+
+.cta h2 {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 30px;
+    margin-bottom: 12px;
+}
+
+.cta p {
+    color: #aab5cc;
+    margin-bottom: 22px;
+}
+
+.cta a {
+    display: inline-block;
+    padding: 12px 25px;
+    border-radius: 8px;
+    background: linear-gradient(90deg, #2563eb, #7c3aed);
+    font-weight: 700;
+    transition: 0.3s;
+}
+
+.cta a:hover {
+    transform: translateY(-4px);
+}
+
+/* FOOTER */
+
+footer {
+    padding: 30px;
+    text-align: center;
+    border-top: 1px solid #293751;
+    color: #9ba8c0;
+}
+
+footer a {
+    color: #67e8f9;
+}
+
+/* RESPONSIVE */
+
+@media(max-width: 800px) {
+
+    .summary {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .details-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .experience-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media(max-width: 600px) {
+
+    nav {
+        flex-direction: column;
+        padding: 15px 0;
+        gap: 12px;
+    }
+
+    .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+
+    .nav-links a {
+        font-size: 12px;
+    }
+
+    .summary {
+        grid-template-columns: 1fr;
+    }
+
+    .project-top,
+    .project-body {
+        padding: 22px;
+    }
+
+    .project-top h2 {
+        font-size: 24px;
+    }
+
+    .section-heading h2 {
+        font-size: 29px;
+    }
+
+    .hero {
+        padding-top: 65px;
+    }
+
+    .cta {
+        padding: 28px 18px;
+    }
+}
+
+@media(prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+
+    *, *::before, *::after {
+        transition-duration: 0.01ms !important;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+
+<header>
+    <div class="container">
+
+        <nav aria-label="Main navigation">
+
+            <a href="index.html" class="logo">VK.</a>
+
+            <ul class="nav-links">
+
+                <li><a href="index.html">Home</a></li>
+
+                <li><a href="about.html">About</a></li>
+
+                <li><a href="skills.html">Skills</a></li>
+
+                <li>
+                    <a href="projects.html" aria-current="page">
+                        Projects
+                    </a>
+                </li>
+
+                <li><a href="index.html#contact">Contact</a></li>
+
+            </ul>
+
+        </nav>
+
+    </div>
+</header>
+
+<main>
+
+<!-- HERO -->
+
+<section class="hero">
+
+    <div class="container">
+
+        <span class="tag">My Work & Experience</span>
+
+        <h1>
+            Turning Ideas Into
+            <span class="gradient-text">Real Projects.</span>
+        </h1>
+
+        <p>
+            Every project is an opportunity to learn,
+            experiment and solve a real-world problem.
+            Explore my development journey across
+            Full-Stack Development, Artificial Intelligence,
+            Machine Learning, IoT and Data Analytics.
+        </p>
+
+        <div class="summary">
+
+            <article class="summary-card">
+                <h2>06</h2>
+                <p>Major Projects</p>
+            </article>
+
+            <article class="summary-card">
+                <h2>04+</h2>
+                <p>Technical Domains</p>
+            </article>
+
+            <article class="summary-card">
+                <h2>01</h2>
+                <p>Hackathon Project Featured</p>
+            </article>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- PROJECTS -->
+
+<section class="projects-section">
+
+<div class="container">
+
+    <div class="section-heading">
+
+        <span class="tag">Portfolio Showcase</span>
+
+        <h2>
+            My Featured
+            <span class="gradient-text">Projects</span>
+        </h2>
+
+        <p>
+            Explore the objectives, features, technologies
+            and experience behind my projects.
+        </p>
+
+    </div>
+
+
+    <!-- PROJECT 01: ECOGUARD AI -->
+
+    <article class="project-card">
+
+        <div class="project-top">
+
+            <span class="project-number">PROJECT 01</span>
+
+            <h2>EcoGuard AI</h2>
+
+            <p class="project-type">
+                AI-Powered Environmental Monitoring
+                & Disaster Risk Intelligence Platform
+            </p>
+
+            <span class="status">
+                Environmental Sustainability Project
+            </span>
+
+        </div>
+
+        <div class="project-body">
+
+            <p class="project-description">
+                EcoGuard AI is a software-based environmental
+                intelligence platform that combines Artificial
+                Intelligence, Machine Learning, geographic
+                information and environmental data to monitor
+                environmental conditions and predict potential
+                disasters.
+
+                The platform focuses on environmental
+                sustainability by bringing multiple environmental
+                monitoring and prediction modules into one
+                integrated application.
+            </p>
+
+            <div class="details-grid">
+
+                <div class="detail-box">
+
+                    <h3>Problem & Objective</h3>
+
+                    <p>
+                        Environmental issues such as forest
+                        degradation, pollution, plastic waste,
+                        floods and landslides require better
+                        monitoring and risk awareness.
+
+                        The objective is to provide an integrated
+                        software platform for environmental
+                        intelligence and early risk identification.
+                    </p>
+
+                </div>
+
+                <div class="detail-box">
+
+                    <h3>Major Modules</h3>
+
+                    <ul>
+                        <li>Forest Monitoring</li>
+                        <li>Smart Waste Management</li>
+                        <li>Air Pollution Monitoring</li>
+                        <li>Plastic Waste Tracking</li>
+                        <li>Flood Risk Prediction</li>
+                        <li>Landslide Susceptibility Prediction</li>
+                        <li>Environmental Intelligence</li>
+                    </ul>
+
+                </div>
+
+                <div class="detail-box">
+
+                    <h3>Key Functionalities</h3>
+
+                    <ul>
+                        <li>Interactive environmental maps</li>
+                        <li>Flood and landslide risk prediction</li>
+                        <li>Vulnerable area identification</li>
+                        <li>Environmental data analytics</li>
+                        <li>AI-powered recommendations</li>
+                        <li>Risk alerts and reports</li>
+                    </ul>
+
+                </div>
+
+                <div class="detail-box">
+
+                    <h3>Technologies Used</h3>
+
+                    <p>
+                        React.js, Python, FastAPI, MongoDB,
+                        Machine Learning, Leaflet Maps
+                        and Environmental APIs.
+                    </p>
+
+                </div>
+
+            </div>
+
+            <div class="experience">
+
+                <h3>My Project Experience & Contribution</h3>
+
+                <p>
+                    I worked on project concept development,
+                    software architecture, dashboard design,
+                    technology integration and AI/ML-based
+                    functionality. This project helped me
+                    explore the application of machine learning,
+                    environmental data and geographic information
+                    in sustainability-focused solutions.
+                </p>
+
+            </div>
+
+            <div class="tech-stack">
+                <span>React.js</span>
+                <span>Python</span>
+                <span>FastAPI</span>
+                <span>MongoDB</span>
+                <span>Machine Learning</span>
+                <span>Leaflet Maps</span>
+                <span>Environmental APIs</span>
+            </div>
+
+        </div>
+
+    </article>
+
+
+    <!-- PROJECT 02: MINE SYNTRA -->
+
+    <article class="project-card">
+
+        <div class="project-top">
+
+            <span class="project-number">PROJECT 02</span>
+
+            <h2>Mine Syntra</h2>
+
+            <p class="project-type">
+                AI-Powered Mine Safety, Monitoring
+                & Rescue Support System
+            </p>
+
+            <span class="status">
+                Smart Mining & IoT Project
+            </span>
+
+        </div>
+
+        <div class="project-body">
+
+            <p class="project-description">
+                Mine Syntra is an intelligent mine safety
+                solution designed to monitor hazardous
+                environmental conditions, track worker safety,
+                detect emergencies and support rescue operations.
+
+                The system combines IoT sensors, communication
+                technologies, AI-based hazard prediction and
+                a live dashboard to improve mine safety.
+            </p>
+
+            <div class="details-grid">
+
+                <div class="detail-box">
+
+                    <h3>Problem & Objective</h3>
+
+                    <p>
+                        Mining environments can expose workers
+                        to dangerous gases, temperature changes,
+                        landslides and flooding.
+
+                        The objective is to improve environmental
+                        monitoring, identify dangerous conditions
+                        early and support rescue teams during
+                        emergencies.
+                    </p>
+
+                </div>
+
+                <div class="detail-box">
+
+                    <h3>Major Features</h3>
+
+                    <ul>
+                        <li>Gas and temperature monitoring</li>
+                        <li>Worker safety and location monitoring</li>
+                        <li>Emergency SOS alerts</li>
+                        <li>Fall and inactivity detection</li>
+                        <li>AI-based hazard prediction</li>
+                        <li>Flood and landslide early prediction</li>
+                        <li>Live monitoring dashboard</li>
+                    </ul>
+
+                </div>
+
+                <div class="detail-box">
+
+                    <h3>Rescue Rover Operation</h3>
+
+                    <p>
+                        The rescue rover is activated only
+                        after a disaster occurs. It enters
+                        the affected mine area, gathers
+                        environmental and condition data,
+                        and transmits information to the
+                        control room to support rescue teams.
+                    </p>
+
+                </div>
+
+                <div class="detail-box">
+
+                    <h3>Technologies Used</h3>
+
+                    <p>
+                        ESP32, Python, React.js, Scikit-learn,
+                        XGBoost, MQTT, LoRa, IoT Sensors
+                        and Embedded Systems.
+                    </p>
+
+                </div>
+
+            </div>
+
+            <div class="experience">
+
+                <h3>My Project Experience & Contribution</h3>
+
+                <p>
+                    I contributed to system architecture,
+                    IoT integration, sensor monitoring,
+                    AI-based safety concepts and dashboard
+                    development.
+
+                    This project provided practical exposure
+                    to combining hardware, software,
+                    communication technologies and intelligent
+                    monitoring into a coordinated safety system.
+                </p>
+
+            </div>
+
+            <div class="tech-stack">
+                <span>ESP32</span>
+                <span>Python</span>
+                <span>React.js</span>
+                <span>Scikit-learn</span>
+                <span>XGBoost</span>
+                <span>MQTT</span>
+                <span>LoRa</span>
+                <span>IoT Sensors</span>
+            </div>
+
+            <span class="status">
+                Internal College-Level SIH 2026 Selection
+            </span>
+
+        </div>
+
+    </article>
+
+
+    <!-- PROJECT 03: GLOBAL INEQUALITY -->
+
+    <article class="project-card">
+
+        <div class="project-top">
+
+            <span class="project-number">PROJECT 03</span>
+
+            <h2>Global Inequality Portal</h2>
+
+            <p class="project-type">
+                Interactive Data Analytics
+                & Visualization Platform
+            </p>
+
+            <span class="status">
+                Data Analytics Project
+            </span>
+
+        </div>
+
+        <div class="project-body">
+
+            <p class="project-description">
+                The Global Inequality Portal is an interactive
+                analytics platform designed to explore global
+                income inequality and social development
+                indicators through data visualization.
+
+                It transforms country-level datasets into
+                meaningful visual insights to help users
+                understand differences in inequality and
+                social conditions across countries and years.
+            </p>
+
+            <div class="details-grid">
+
+                <div class="detail-box">
+
+                    <h3>Problem & Objective</h3>
+
+                    <p>
+                        Understanding global inequality requires
+                        analysing multiple indicators and
+                        comparing data across countries.
+
+                        The objective is to present complex
+                        statistical information through
+                        interactive dashboards and visual
+                        comparisons.
+                    </p>
+
+                </div>
+
+                <div class="detail-box">
+
+                    <h3>Major Features</h3>
+
+                    <ul>
+                        <li>Global income distribution analysis</li>
+                        <li>Gini coefficient visualization</li>
+                        <li>Female labour participation analysis</li>
+                        <li>Access to safe water analytics</li>
+                        <li>Country-wise comparisons</li>
+                        <li>Interactive data presentation</li>
+                    </ul>
+
+                </div>
+
+                <div class="detail-box">
+
+                    <h3>Technical Approach</h3>
+
+                    <p>
+                        Data analytics, country-level
+                        comparisons, statistical visualization
+                        and interactive reporting are used
+                        to present social and economic indicators.
+                    </p>
+
+                </div>
+
+                <div class="detail-box">
+
+                    <h3>Technologies Used</h3>
+
+                    <p>
+                        Power BI, Python, Streamlit
+                        and Data Visualization.
+                    </p>
+
+                </div>
+
+            </div>
+
+            <div class="experience">
+
+                <h3>My Project Experience</h3>
+
+                <p>
+                    This project helped me gain practical
+                    experience in data analysis, dashboard
+                    development, visual storytelling and
+                    presenting complex information through
+                    interactive charts and analytical reports.
+                </p>
+
+            </div>
+
+            <div class="tech-stack">
+                <span>Power BI</span>
+                <span>Python</span>
+                <span>Streamlit</span>
+                <span>Data Analytics</span>
+                <span>Data Visualization</span>
+            </div>
+
+        </div>
+
+    </article>
+
+
+    <!-- PROJECT 04: DISASTERSAFE -->
+
+    <article class="project-card">
+
+        <div class="project-top">
+
+            <span class="project-number">PROJECT 04</span>
+
+            <h2>DisasterSafe</h2>
+
+            <p class="project-type">
+                Disaster Preparedness
+                & Response Platform
+            </p>
+
+            <span class="status">
+                Web Application Project
+            </span>
+
+        </div>
+
+        <div class="project-body">
+
+            <p class="project-description">
+                DisasterSafe is a web-based disaster management
+                application designed to provide disaster-related
+                information and support different categories
+                of users through dedicated dashboards.
+
+                The platform provides a structured environment
+                for students, staff and administrators to
+                access relevant disaster preparedness
+                information and application features.
+            </p>
+
+            <div class="details-grid">
+
+                <div class="detail-box">
+
+                    <h3>Problem & Objective</h3>
+
+                    <p>
+                        Disaster preparedness information
+                        and management activities need
+                        an organised platform with appropriate
+                        user access.
+
+                        The objective is to provide a
+                        role-based disaster preparedness
+                        and response interface.
+                    </p>
+
+                </div>
+
+                <div class="detail-box">
+
+                    <h3>Major Features</h3>
+
+                    <ul>
+                        <li>Student Dashboard</li>
+                        <li>Staff Dashboard</li>
+                        <li>Admin Dashboard</li>
+                        <li>Disaster Preparedness Information</li>
+                        <li>User-Based Access</li>
+                        <li>Local Data Persistence</li>
+                    </ul>
+
+                </div>
+
+                <div class="detail-box">
+
+                    <h3>Technical Approach</h3>
+
+                    <p>
+                        The application uses different
+                        dashboard interfaces and browser-based
+                        local storage to support its
+                        user-specific functions and data.
+                    </p>
+
+                </div>
+
+                <div class="detail-box">
+
+                    <h3>Technologies Used</h3>
+
+                    <p>
+                        React and Web Technologies,
+                        JavaScript, CSS and Local Storage.
+                    </p>
+
+                </div>
+
+            </div>
+
+            <div class="experience">
+
+                <h3>My Project Experience</h3>
+
+                <p>
+                    This project provided experience in
+                    developing web interfaces, implementing
+                    role-based dashboard concepts, organising
+                    application features and managing
+                    browser-side data using Local Storage.
+                </p>
+
+            </div>
+
+            <div class="tech-stack">
+                <span>React</span>
+                <span>JavaScript</span>
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>Local Storage</span>
+            </div>
+
+        </div>
+
+    </article>
+
+
+    <!-- PROJECT 05: ONLINE EXAMINATION -->
+
+    <article class="project-card">
+
+        <div class="project-top">
+
+            <span class="project-number">PROJECT 05</span>
+
+            <h2>Online Examination System</h2>
+
+            <p class="project-type">
+                Automated Online Assessment
+                & Examination Platform
+            </p>
+
+            <span class="status">
+                Web Development Project
+            </span>
+
+        </div>
+
+        <div class="project-body">
+
+            <p class="project-description">
+                The Online Examination System is a web-based
+                platform designed to conduct online tests
+                with automated question selection and
+                assessment.
+
+                It combines timed examinations, randomized
+                questions, structured question management
+                and automatic score calculation.
+            </p>
+
+            <div class="details-grid">
+
+                <div class="detail-box">
+
+                    <h3>Problem & Objective</h3>
+
+                    <p>
+                        Online assessments require an
+                        organised way to present questions,
+                        control examination time and
+                        calculate student scores.
+
+                        The objective is to simplify
+                        the examination process through
+                        an interactive web application.
+                    </p>
+
+                </div>
+
+                <div class="detail-box">
+
+                    <h3>Major Features</h3>
+
+                    <ul>
+                        <li>45-minute examination timer</li>
+                        <li>Randomized question selection</li>
+                        <li>CSV-based question management</li>
+                        <li>Automated score calculation</li>
+                        <li>AI-based viva concept</li>
+                        <li>Speech Recognition Integration Concept</li>
+                    </ul>
+
+                </div>
+
+                <div class="detail-box">
+
+                    <h3>Technical Approach</h3>
+
+                    <p>
+                        JavaScript handles examination
+                        interactions, question selection,
+                        timer functionality and score
+                        calculation. CSV data is used
+                        for question management.
+                    </p>
+
+                </div>
+
+                <div class="detail-box">
+
+                    <h3>Technologies Used</h3>
+
+                    <p>
+                        JavaScript, HTML, CSS,
+                        CSV Data Handling and
+                        Speech Recognition.
+                    </p>
+
+                </div>
+
+            </div>
+
+            <div class="experience">
+
+                <h3>My Project Experience</h3>
+
+                <p>
+                    This project helped me develop practical
+                    knowledge in JavaScript programming,
+                    time-based application logic, dynamic
+                    question handling, automated evaluation
+                    and browser-based interaction.
+                </p>
+
+            </div>
+
+            <div class="tech-stack">
+                <span>JavaScript</span>
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>CSV</span>
+                <span>Speech Recognition</span>
+            </div>
+
+        </div>
+
+    </article>
+
+
+    <!-- PROJECT 06: FACTORYSHIELD AI -->
+
+    <article class="project-card">
+
+        <div class="project-top">
+
+            <span class="project-number">PROJECT 06</span>
+
+            <h2>FactoryShield AI</h2>
+
+            <p class="project-type">
+                Autonomous Multi-Agent
+                Manufacturing Intelligence System
+            </p>
+
+            <span class="status">
+                GENISYS '27 – TRICKY TRIOS
+            </span>
+
+        </div>
+
+        <div class="project-body">
+
+            <p class="project-description">
+                FactoryShield AI is an autonomous AI-based
+                manufacturing coordination platform
+                designed to identify and respond to
+                operational disruptions in industrial
+                environments.
+
+                It focuses on coordinating specialised
+                AI agents to monitor machine conditions,
+                analyse inventory, investigate quality
+                issues, optimise production schedules
+                and generate recovery plans.
+            </p>
+
+            <div class="details-grid">
+
+                <div class="detail-box">
+
+                    <h3>Problem & Objective</h3>
+
+                    <p>
+                        Manufacturing operations can be
+                        disrupted by machine failures,
+                        material shortages, production delays
+                        and quality issues.
+
+                        The objective is to create an
+                        intelligent system that can
+                        investigate disruptions, coordinate
+                        specialised agents and recommend
+                        effective recovery strategies.
+                    </p>
+
+                </div>
+
+                <div class="detail-box">
+
+                    <h3>Major Features</h3>
+
+                    <ul>
+                        <li>Machine Failure Prediction</li>
+                        <li>Inventory Availability Monitoring</li>
+                        <li>Quality Issue Investigation</li>
+                        <li>Production Schedule Optimization</li>
+                        <li>AI-Based Recovery Planning</li>
+                        <li>Human Approval for Safety-Critical Decisions</li>
+                    </ul>
+
+                </div>
+
+                <div class="detail-box">
+
+                    <h3>AI Agent Coordination</h3>
+
+                    <p>
+                        Specialised agents analyse different
+                        factory operations. Their findings
+                        support coordinated investigation
+                        and recovery planning instead of
+                        relying on isolated monitoring systems.
+                    </p>
+
+                </div>
+
+                <div class="detail-box">
+
+                    <h3>Technologies & Concepts</h3>
+
+                    <p>
+                        Artificial Intelligence, Machine
+                        Learning, Multi-Agent Systems,
+                        LangGraph, Python, FastAPI,
+                        Scikit-learn, XGBoost,
+                        Google OR-Tools and SimPy.
+                    </p>
+
+                </div>
+
+            </div>
+
+            <div class="experience">
+
+                <h3>My Project Experience</h3>
+
+                <p>
+                    Working with team TRICKY TRIOS, I am
+                    developing this project for the
+                    GENISYS '27 hackathon organised by
+                    MNIT Jaipur E-Cell.
+
+                    The project explores industrial AI,
+                    multi-agent coordination, predictive
+                    maintenance, manufacturing analytics
+                    and intelligent production recovery.
+
+                    It provides an opportunity to understand
+                    how specialised AI agents can work
+                    together to address complex industrial
+                    operational problems.
+                </p>
+
+            </div>
+
+            <div class="tech-stack">
+                <span>Python</span>
+                <span>FastAPI</span>
+                <span>React.js</span>
+                <span>LangGraph</span>
+                <span>Scikit-learn</span>
+                <span>XGBoost</span>
+                <span>Google OR-Tools</span>
+                <span>SimPy</span>
+                <span>PostgreSQL</span>
+                <span>Recharts</span>
+            </div>
+
+            <div class="experience">
+
+                <h3>Team Details</h3>
+
+                <p>
+                    <strong>Team:</strong> TRICKY TRIOS<br>
+                    <strong>Members:</strong> Vinothkumar C,
+                    Rohith B and Bharani RM.<br>
+                    <strong>Domain:</strong> Industrial AI
+                    and Manufacturing.
+                </p>
+
+            </div>
+
+        </div>
+
+    </article>
+
+</div>
+
+</section>
+
+
+<!-- PROJECT EXPERIENCE -->
+
+<section class="experience-section">
+
+    <div class="container">
+
+        <div class="section-heading">
+
+            <span class="tag">What I Have Learned</span>
+
+            <h2>
+                My Development
+                <span class="gradient-text">Experience</span>
+            </h2>
+
+            <p>
+                Technical knowledge gained through
+                practical project development.
+            </p>
+
+        </div>
+
+        <div class="experience-grid">
+
+            <article class="experience-card">
+
+                <h3>Full-Stack Web Development</h3>
+
+                <p>
+                    Experience in developing frontend
+                    interfaces, responsive layouts,
+                    dashboards, backend integrations
+                    and web-based applications.
+                </p>
+
+            </article>
+
+            <article class="experience-card">
+
+                <h3>Artificial Intelligence & ML</h3>
+
+                <p>
+                    Practical exploration of machine
+                    learning applications, predictive
+                    analytics, risk prediction and
+                    intelligent decision support.
+                </p>
+
+            </article>
+
+            <article class="experience-card">
+
+                <h3>IoT & Embedded Systems</h3>
+
+                <p>
+                    Experience with ESP32, sensors,
+                    hardware integration, MQTT and
+                    LoRa communication concepts for
+                    monitoring applications.
+                </p>
+
+            </article>
+
+            <article class="experience-card">
+
+                <h3>Data Analytics & Visualization</h3>
+
+                <p>
+                    Experience in exploring datasets,
+                    creating analytical dashboards,
+                    presenting statistical information
+                    and visualising meaningful insights.
+                </p>
+
+            </article>
+
+            <article class="experience-card">
+
+                <h3>Teamwork & Project Development</h3>
+
+                <p>
+                    Learning to plan projects, collaborate
+                    with teammates, investigate technical
+                    problems and transform ideas into
+                    functional solutions.
+                </p>
+
+            </article>
+
+            <article class="experience-card">
+
+                <h3>Research & Innovation</h3>
+
+                <p>
+                    Exploring emerging technologies and
+                    applying innovative approaches to
+                    environmental monitoring, mine safety
+                    and industrial automation challenges.
+                </p>
+
+            </article>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- FINAL CTA -->
+
+<section class="container">
+
+    <div class="cta">
+
+        <h2>
+            Have an Idea?
+            <span class="gradient-text">Let's Build It.</span>
+        </h2>
+
+        <p>
+            I am always interested in learning,
+            collaborating and developing meaningful
+            technology solutions.
+        </p>
+
+        <a href="index.html#contact">
+            Let's Connect →
+        </a>
+
+    </div>
+
+</section>
+
+</main>
+
+<footer>
+
+    <p>
+        Designed & Developed by
+        <a href="contact.html">Vinothkumar C</a>
+    </p>
+
+    <p>© 2026 All Rights Reserved.</p>
+
+</footer>
+
+</body>
+</html>

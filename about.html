@@ -1,0 +1,1232 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Learn about Vinothkumar C, an Electronics and Communication Engineering student, Full-Stack Developer, AI/ML enthusiast and IoT developer.">
+
+    <meta name="author" content="Vinothkumar C">
+    <meta name="theme-color" content="#080d1c">
+
+    <title>About Me | Vinothkumar C</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            scroll-padding-top: 90px;
+        }
+
+        body {
+            background: #080d1c;
+            color: #f5f7ff;
+            font-family: 'DM Sans', sans-serif;
+            line-height: 1.7;
+        }
+
+        a {
+            color: inherit;
+            text-decoration: none;
+        }
+
+        button {
+            font: inherit;
+        }
+
+        :focus-visible {
+            outline: 3px solid #67e8f9;
+            outline-offset: 5px;
+        }
+
+        .container {
+            width: min(1120px, 90%);
+            margin: auto;
+        }
+
+        .gradient-text {
+            background: linear-gradient(90deg, #67e8f9, #a78bfa);
+            background-clip: text;
+            -webkit-background-clip: text;
+            color: transparent;
+        }
+
+        /* NAVIGATION */
+
+        header {
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            background: rgba(8, 13, 28, 0.95);
+            border-bottom: 1px solid #26334d;
+            backdrop-filter: blur(15px);
+        }
+
+        nav {
+            min-height: 76px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-family: 'Space Grotesk', sans-serif;
+            font-size: 27px;
+            font-weight: 800;
+            color: #67e8f9;
+        }
+
+        .nav-links {
+            display: flex;
+            align-items: center;
+            gap: 27px;
+            list-style: none;
+        }
+
+        .nav-links a {
+            font-size: 14px;
+            color: #bdc8dd;
+            transition: 0.3s;
+        }
+
+        .nav-links a:hover,
+        .nav-links a[aria-current="page"] {
+            color: #67e8f9;
+        }
+
+        /* PAGE INTRO */
+
+        .page-intro {
+            padding: 95px 0 55px;
+            background:
+                radial-gradient(
+                    circle at 85% 20%,
+                    rgba(124, 58, 237, 0.17),
+                    transparent 38%
+                );
+        }
+
+        .tag {
+            color: #67e8f9;
+            font-size: 13px;
+            font-weight: 700;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+        }
+
+        h1, h2, h3 {
+            font-family: 'Space Grotesk', sans-serif;
+        }
+
+        .page-intro h1 {
+            font-size: clamp(42px, 6vw, 68px);
+            line-height: 1.2;
+            margin: 20px 0;
+        }
+
+        .page-intro p.description {
+            color: #aab5cc;
+            font-size: 17px;
+            max-width: 750px;
+        }
+
+        /* PROFILE SECTION */
+
+        .profile-section {
+            padding: 45px 0 85px;
+        }
+
+        .profile-card {
+            display: grid;
+            grid-template-columns: 0.8fr 1.2fr;
+            align-items: center;
+            gap: 55px;
+            padding: 40px;
+            border: 1px solid #293751;
+            border-radius: 20px;
+            background: linear-gradient(
+                135deg,
+                #10182b,
+                #111c34
+            );
+        }
+
+        .profile-wrapper {
+            display: flex;
+            justify-content: center;
+        }
+
+        .profile-frame {
+            width: 290px;
+            height: 350px;
+            padding: 7px;
+            border-radius: 45% 45% 20px 20px;
+            background: linear-gradient(
+                145deg,
+                #67e8f9,
+                #7c3aed
+            );
+            box-shadow: 0 0 55px rgba(103, 232, 249, 0.15);
+        }
+
+        .profile-frame img {
+            width: 100%;
+            height: 100%;
+            display: block;
+            object-fit: cover;
+            object-position: center;
+            border-radius: inherit;
+            background: #17223a;
+        }
+
+        .profile-details h2 {
+            font-size: 34px;
+            margin: 12px 0;
+        }
+
+        .role {
+            color: #67e8f9;
+            font-size: 16px;
+            font-weight: 600;
+            margin-bottom: 20px;
+        }
+
+        .profile-details p {
+            color: #aab5cc;
+            margin-bottom: 15px;
+        }
+
+        .profile-buttons {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 13px;
+            margin-top: 25px;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 12px 23px;
+            border-radius: 8px;
+            font-weight: 700;
+            transition: 0.3s;
+        }
+
+        .primary-btn {
+            background: linear-gradient(90deg, #2563eb, #7c3aed);
+            color: white;
+        }
+
+        .outline-btn {
+            border: 1px solid #52627e;
+            color: white;
+        }
+
+        .btn:hover {
+            transform: translateY(-4px);
+        }
+
+        /* SECTION HEADINGS */
+
+        .section {
+            padding: 75px 0;
+        }
+
+        .section-heading {
+            text-align: center;
+            margin-bottom: 45px;
+        }
+
+        .section-heading h2 {
+            font-size: 36px;
+        }
+
+        .section-heading p {
+            color: #9ba8c0;
+            margin-top: 8px;
+        }
+
+        /* EDUCATION */
+
+        .education-card {
+            max-width: 850px;
+            margin: auto;
+            padding: 30px;
+            background: #10182b;
+            border: 1px solid #293751;
+            border-left: 4px solid #67e8f9;
+            border-radius: 13px;
+        }
+
+        .education-card h3 {
+            color: #67e8f9;
+            font-size: 23px;
+            margin-bottom: 10px;
+        }
+
+        .education-card p {
+            color: #aab5cc;
+            margin: 5px 0;
+        }
+
+        /* PROFESSIONAL IDENTITIES */
+
+        .identity-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+        }
+
+        .identity-card {
+            padding: 30px 23px;
+            text-align: center;
+            border: 1px solid #293751;
+            background: #10182b;
+            border-radius: 16px;
+            transition: 0.3s;
+        }
+
+        .identity-card:hover {
+            transform: translateY(-7px);
+            border-color: #67e8f9;
+        }
+
+        .identity-icon {
+            font-size: 35px;
+            margin-bottom: 12px;
+        }
+
+        .identity-card h3 {
+            color: #67e8f9;
+            margin-bottom: 10px;
+        }
+
+        .identity-card p {
+            font-size: 14px;
+            color: #aab5cc;
+        }
+
+        /* TECHNICAL SKILLS */
+
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 18px;
+        }
+
+        .skill-card {
+            padding: 24px;
+            background: #10182b;
+            border: 1px solid #293751;
+            border-radius: 13px;
+            transition: 0.3s;
+        }
+
+        .skill-card:hover {
+            border-color: #67e8f9;
+        }
+
+        .skill-card h3 {
+            color: #67e8f9;
+            font-size: 19px;
+            margin-bottom: 13px;
+        }
+
+        .skill-card p {
+            color: #b5bfd3;
+            font-size: 14px;
+            line-height: 2;
+        }
+
+        /* PROJECTS */
+
+        .projects-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+        }
+
+        .project-card {
+            padding: 28px;
+            background: #10182b;
+            border: 1px solid #293751;
+            border-radius: 15px;
+            transition: 0.3s;
+        }
+
+        .project-card:hover {
+            transform: translateY(-5px);
+            border-color: #67e8f9;
+        }
+
+        .project-number {
+            color: #67e8f9;
+            font-size: 13px;
+            font-weight: 700;
+            letter-spacing: 2px;
+        }
+
+        .project-card h3 {
+            font-size: 22px;
+            margin: 12px 0;
+        }
+
+        .project-card p {
+            color: #aab5cc;
+            font-size: 14px;
+        }
+
+        .project-tech {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin-top: 18px;
+        }
+
+        .project-tech span {
+            font-size: 12px;
+            color: #67e8f9;
+            background: #182b43;
+            padding: 5px 11px;
+            border-radius: 20px;
+        }
+
+        /* EXPERIENCE */
+
+        .experience-list {
+            max-width: 850px;
+            margin: auto;
+            display: grid;
+            gap: 18px;
+        }
+
+        .experience-card {
+            padding: 26px;
+            background: #10182b;
+            border: 1px solid #293751;
+            border-radius: 13px;
+        }
+
+        .experience-card h3 {
+            color: #67e8f9;
+            font-size: 21px;
+            margin-bottom: 7px;
+        }
+
+        .experience-card p {
+            color: #aab5cc;
+            font-size: 14px;
+        }
+
+        .experience-label {
+            display: inline-block;
+            margin-top: 12px;
+            color: #c4b5fd;
+            font-size: 12px;
+            background: #252044;
+            padding: 5px 12px;
+            border-radius: 20px;
+        }
+
+        /* STRENGTHS */
+
+        .strengths {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 13px;
+        }
+
+        .strengths span {
+            padding: 12px 20px;
+            background: #10182b;
+            border: 1px solid #34425e;
+            border-radius: 30px;
+            color: #c8d4ea;
+            font-size: 14px;
+        }
+
+        /* CAREER GOAL */
+
+        .career-card {
+            max-width: 850px;
+            margin: auto;
+            text-align: center;
+            padding: 40px;
+            border: 1px solid #34425e;
+            border-radius: 18px;
+            background: linear-gradient(
+                135deg,
+                rgba(37, 99, 235, 0.13),
+                rgba(124, 58, 237, 0.15)
+            );
+        }
+
+        .career-card h2 {
+            font-size: 29px;
+            margin-bottom: 15px;
+        }
+
+        .career-card p {
+            color: #b8c4da;
+        }
+
+        /* FOOTER */
+
+        footer {
+            text-align: center;
+            padding: 30px 15px;
+            border-top: 1px solid #293751;
+            color: #9ba8c0;
+        }
+
+        footer a {
+            color: #67e8f9;
+        }
+
+        /* RESPONSIVE DESIGN */
+
+        @media(max-width: 850px) {
+            .profile-card {
+                grid-template-columns: 1fr;
+                text-align: center;
+            }
+
+            .profile-buttons {
+                justify-content: center;
+            }
+
+            .identity-grid,
+            .skills-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media(max-width: 600px) {
+            nav {
+                flex-direction: column;
+                padding: 15px 0;
+                gap: 12px;
+            }
+
+            .nav-links {
+                gap: 12px;
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+
+            .nav-links a {
+                font-size: 12px;
+            }
+
+            .profile-card {
+                padding: 22px;
+            }
+
+            .profile-frame {
+                width: 230px;
+                height: 285px;
+            }
+
+            .identity-grid,
+            .skills-grid,
+            .projects-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .section-heading h2 {
+                font-size: 29px;
+            }
+
+            .page-intro {
+                padding-top: 65px;
+            }
+
+            .career-card {
+                padding: 25px;
+            }
+        }
+
+        @media(prefers-reduced-motion: reduce) {
+            html {
+                scroll-behavior: auto;
+            }
+
+            *, *::before, *::after {
+                transition-duration: 0.01ms !important;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <div class="container">
+        <nav aria-label="Main navigation">
+
+            <a href="index.html" class="logo">
+                VK.
+            </a>
+
+            <ul class="nav-links">
+                
+
+                <li>
+                    <a href="about.html" aria-current="page">
+                        About
+                    </a>
+                </li>
+
+                <li><a href="index.html#skills">Skills</a></li>
+                <li><a href="index.html#projects">Projects</a></li>
+                <li><a href="index.html#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+<main>
+
+    <!-- PAGE INTRO -->
+
+    <section class="page-intro">
+        <div class="container">
+
+            <span class="tag">Discover My Story</span>
+
+            <h1>
+                About <span class="gradient-text">Me.</span>
+                <br>
+                Beyond Code & Technology.
+            </h1>
+
+            <p class="description">
+                I believe technology is more than writing code.
+                It is about identifying real-world challenges,
+                exploring innovative ideas and transforming
+                them into meaningful solutions.
+            </p>
+
+        </div>
+    </section>
+
+    <!-- PERSONAL INTRODUCTION -->
+
+    <section class="profile-section">
+        <div class="container">
+
+            <article class="profile-card">
+
+                <div class="profile-wrapper">
+                    <div class="profile-frame">
+
+                        <img
+                            src="images/profile.jpeg"
+                            alt="Professional portrait of Vinothkumar C"
+                        >
+
+                    </div>
+                </div>
+
+                <div class="profile-details">
+
+                    <span class="tag">Who I Am</span>
+
+                    <h2>
+                        Hi, I'm
+                        <span class="gradient-text">
+                            Vinothkumar C
+                        </span>
+                    </h2>
+
+                    <div class="role">
+                        ECE Student | Developer | Technology Enthusiast
+                    </div>
+
+                    <p>
+                        I am a third-year Electronics and Communication
+                        Engineering student at VSB Engineering College,
+                        Karur, Tamil Nadu.
+                    </p>
+
+                    <p>
+                        I have a strong interest in Full-Stack Web
+                        Development, Artificial Intelligence,
+                        Machine Learning and Internet of Things.
+                    </p>
+
+                    <p>
+                        I enjoy developing practical applications,
+                        building intelligent systems, experimenting
+                        with emerging technologies and solving
+                        real-world problems through innovation.
+                    </p>
+
+                    <div class="profile-buttons">
+
+                        <a href="index.html#projects"
+                           class="btn primary-btn">
+                            Explore Projects →
+                        </a>
+
+                        <a href="index.html#contact"
+                           class="btn outline-btn">
+                            Contact Me
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </article>
+
+        </div>
+    </section>
+
+    <!-- EDUCATION -->
+
+    <section class="section" aria-labelledby="education-title">
+
+        <div class="container">
+
+            <div class="section-heading">
+                <span class="tag">Academic Background</span>
+                <h2 id="education-title">
+                    My <span class="gradient-text">Education</span>
+                </h2>
+                <p>Building a strong foundation for my future.</p>
+            </div>
+
+            <article class="education-card">
+
+                <h3>
+                    Bachelor of Engineering – ECE
+                </h3>
+
+                <p><strong>Institution:</strong> VSB Engineering College</p>
+
+                <p><strong>Location:</strong> Karur, Tamil Nadu</p>
+
+                <p><strong>Department:</strong> Electronics and Communication Engineering</p>
+
+                <p><strong>Academic Level:</strong> Third Year (2026)</p>
+
+                <p>
+                    <strong>Academic Interests:</strong>
+                    Software Development, AI/ML, IoT,
+                    Embedded Systems and Data Analytics.
+                </p>
+
+            </article>
+
+        </div>
+    </section>
+
+    <!-- PROFESSIONAL IDENTITIES -->
+
+    <section class="section" aria-labelledby="identity-title">
+
+        <div class="container">
+
+            <div class="section-heading">
+                <span class="tag">What I Do</span>
+                <h2 id="identity-title">
+                    My Professional <span class="gradient-text">Focus</span>
+                </h2>
+                <p>Three major areas driving my technical journey.</p>
+            </div>
+
+            <div class="identity-grid">
+
+                <article class="identity-card">
+                    <div class="identity-icon" aria-hidden="true">
+                        💻
+                    </div>
+
+                    <h3>Full-Stack Developer</h3>
+
+                    <p>
+                        Building responsive web applications,
+                        interactive dashboards and practical
+                        software solutions using modern
+                        frontend and backend technologies.
+                    </p>
+                </article>
+
+                <article class="identity-card">
+                    <div class="identity-icon" aria-hidden="true">
+                        🤖
+                    </div>
+
+                    <h3>AI/ML Enthusiast</h3>
+
+                    <p>
+                        Exploring machine learning,
+                        predictive analytics, anomaly
+                        detection and AI-powered
+                        decision support systems.
+                    </p>
+                </article>
+
+                <article class="identity-card">
+                    <div class="identity-icon" aria-hidden="true">
+                        ⚡
+                    </div>
+
+                    <h3>IoT Developer</h3>
+
+                    <p>
+                        Developing smart monitoring systems
+                        using ESP32, Arduino, sensors and
+                        wireless communication technologies.
+                    </p>
+                </article>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- TECHNICAL SKILLS -->
+
+    <section class="section" aria-labelledby="skills-title">
+
+        <div class="container">
+
+            <div class="section-heading">
+                <span class="tag">My Technical Toolkit</span>
+
+                <h2 id="skills-title">
+                    Technical <span class="gradient-text">Skills</span>
+                </h2>
+
+                <p>Technologies and tools I work with.</p>
+            </div>
+
+            <div class="skills-grid">
+
+                <article class="skill-card">
+                    <h3>Programming Languages</h3>
+                    <p>
+                        Java<br>
+                        Python<br>
+                        JavaScript
+                    </p>
+                </article>
+
+                <article class="skill-card">
+                    <h3>Frontend Development</h3>
+                    <p>
+                        HTML5<br>
+                        CSS3<br>
+                        React.js<br>
+                        Responsive Web Design<br>
+                        Dashboard Development
+                    </p>
+                </article>
+
+                <article class="skill-card">
+                    <h3>Backend Development</h3>
+                    <p>
+                        Python FastAPI<br>
+                        REST API Development<br>
+                        Backend Integration<br>
+                        API Communication
+                    </p>
+                </article>
+
+                <article class="skill-card">
+                    <h3>AI & Machine Learning</h3>
+                    <p>
+                        Scikit-learn<br>
+                        XGBoost<br>
+                        Predictive Analytics<br>
+                        Anomaly Detection<br>
+                        Data Analysis
+                    </p>
+                </article>
+
+                <article class="skill-card">
+                    <h3>IoT & Embedded Systems</h3>
+                    <p>
+                        ESP32<br>
+                        Arduino<br>
+                        MQTT<br>
+                        LoRa<br>
+                        Sensor Integration
+                    </p>
+                </article>
+
+                <article class="skill-card">
+                    <h3>Database & Analytics</h3>
+                    <p>
+                        MongoDB<br>
+                        Power BI<br>
+                        Streamlit<br>
+                        Data Visualization<br>
+                        Data Management
+                    </p>
+                </article>
+
+                <article class="skill-card">
+                    <h3>Development Tools</h3>
+                    <p>
+                        GitHub<br>
+                        Visual Studio Code<br>
+                        Antigravity<br>
+                        Version Control
+                    </p>
+                </article>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- MAJOR PROJECTS -->
+
+    <section class="section" aria-labelledby="projects-title">
+
+        <div class="container">
+
+            <div class="section-heading">
+                <span class="tag">Ideas Into Applications</span>
+
+                <h2 id="projects-title">
+                    My Major <span class="gradient-text">Projects</span>
+                </h2>
+
+                <p>Practical implementations of my technical knowledge.</p>
+            </div>
+
+            <div class="projects-grid">
+
+                <article class="project-card">
+
+                    <span class="project-number">PROJECT 01</span>
+
+                    <h3>EcoGuard AI</h3>
+
+                    <p>
+                        An AI-powered environmental monitoring
+                        and disaster risk intelligence platform.
+                        It focuses on forest monitoring, smart
+                        waste management, pollution analysis,
+                        flood risk and landslide prediction.
+                    </p>
+
+                    <div class="project-tech">
+                        <span>React.js</span>
+                        <span>Python</span>
+                        <span>FastAPI</span>
+                        <span>MongoDB</span>
+                        <span>Machine Learning</span>
+                    </div>
+
+                </article>
+
+                <article class="project-card">
+
+                    <span class="project-number">PROJECT 02</span>
+
+                    <h3>Mine Syntra</h3>
+
+                    <p>
+                        An AI-powered underground mine safety
+                        and rescue system designed for
+                        environmental monitoring, worker
+                        safety, emergency alerts and rescue
+                        support using IoT technologies.
+                    </p>
+
+                    <div class="project-tech">
+                        <span>ESP32</span>
+                        <span>Python</span>
+                        <span>React.js</span>
+                        <span>MQTT</span>
+                        <span>LoRa</span>
+                    </div>
+
+                </article>
+
+                <article class="project-card">
+
+                    <span class="project-number">PROJECT 03</span>
+
+                    <h3>Global Inequality Portal</h3>
+
+                    <p>
+                        A data analytics platform exploring
+                        global income inequality, Gini
+                        coefficients, female labour
+                        participation and access to safe water.
+                    </p>
+
+                    <div class="project-tech">
+                        <span>Power BI</span>
+                        <span>Python</span>
+                        <span>Streamlit</span>
+                        <span>Data Analytics</span>
+                    </div>
+
+                </article>
+
+                <article class="project-card">
+
+                    <span class="project-number">PROJECT 04</span>
+
+                    <h3>DisasterSafe</h3>
+
+                    <p>
+                        A web-based disaster preparedness
+                        and response platform featuring
+                        student, staff and administrator
+                        dashboards with role-based access.
+                    </p>
+
+                    <div class="project-tech">
+                        <span>React</span>
+                        <span>JavaScript</span>
+                        <span>CSS</span>
+                        <span>Local Storage</span>
+                    </div>
+
+                </article>
+
+                <article class="project-card">
+
+                    <span class="project-number">PROJECT 05</span>
+
+                    <h3>Online Examination System</h3>
+
+                    <p>
+                        A web-based examination platform
+                        featuring randomized questions,
+                        a 45-minute timer, automated
+                        assessment and a speech-recognition
+                        based AI viva concept.
+                    </p>
+
+                    <div class="project-tech">
+                        <span>JavaScript</span>
+                        <span>HTML</span>
+                        <span>CSS</span>
+                        <span>Speech Recognition</span>
+                    </div>
+
+                </article>
+
+                <article class="project-card">
+
+                    <span class="project-number">HACKATHON PROJECT</span>
+
+                    <h3>FactoryShield AI</h3>
+
+                    <p>
+                        An autonomous multi-agent manufacturing
+                        intelligence system designed to predict
+                        machine failures, investigate operational
+                        disruptions, optimize production and
+                        generate recovery plans.
+                    </p>
+
+                    <div class="project-tech">
+                        <span>AI</span>
+                        <span>Machine Learning</span>
+                        <span>LangGraph</span>
+                        <span>FastAPI</span>
+                        <span>OR-Tools</span>
+                    </div>
+
+                </article>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- INTERNSHIPS AND EXPERIENCE -->
+
+    <section class="section" aria-labelledby="experience-title">
+
+        <div class="container">
+
+            <div class="section-heading">
+
+                <span class="tag">Learning & Experience</span>
+
+                <h2 id="experience-title">
+                    Internships & <span class="gradient-text">Activities</span>
+                </h2>
+
+                <p>My professional learning and project experiences.</p>
+
+            </div>
+
+            <div class="experience-list">
+
+                <article class="experience-card">
+
+                    <h3>Infosys Virtual Internship 6.0</h3>
+
+                    <p>
+                        Shortlisted for the Infosys Virtual
+                        Internship 6.0 program, with a focus
+                        on developing practical technology
+                        knowledge and professional skills.
+                    </p>
+
+                    <span class="experience-label">
+                        Shortlisted
+                    </span>
+
+                </article>
+
+                <article class="experience-card">
+
+                    <h3>1M1B Green Internship – YIRP</h3>
+
+                    <p>
+                        Environmental sustainability and
+                        technology innovation experience
+                        associated with EcoGuard AI,
+                        focusing on environmental monitoring
+                        and disaster prediction.
+                    </p>
+
+                    <span class="experience-label">
+                        Environmental Innovation
+                    </span>
+
+                </article>
+
+                <article class="experience-card">
+
+                    <h3>GENISYS '27 – FactoryShield AI</h3>
+
+                    <p>
+                        Working with team TRICKY TRIOS on
+                        FactoryShield AI, an autonomous
+                        multi-agent system for intelligent
+                        industrial operations and predictive
+                        factory recovery.
+                    </p>
+
+                    <span class="experience-label">
+                        Hackathon Project
+                    </span>
+
+                </article>
+
+                <article class="experience-card">
+
+                    <h3>Smart India Hackathon 2026</h3>
+
+                    <p>
+                        Mine Syntra received internal
+                        college-level selection for the
+                        Smart India Hackathon 2026 project
+                        submission.
+                    </p>
+
+                    <span class="experience-label">
+                        Internal College-Level Selection
+                    </span>
+
+                </article>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- STRENGTHS -->
+
+    <section class="section" aria-labelledby="strengths-title">
+
+        <div class="container">
+
+            <div class="section-heading">
+                <span class="tag">Beyond Technical Skills</span>
+
+                <h2 id="strengths-title">
+                    My Core <span class="gradient-text">Strengths</span>
+                </h2>
+
+                <p>Values that guide the way I work and learn.</p>
+            </div>
+
+            <div class="strengths">
+
+                <span>Problem Solving</span>
+                <span>Logical Thinking</span>
+                <span>Creative Development</span>
+                <span>Team Collaboration</span>
+                <span>Technical Research</span>
+                <span>Project Planning</span>
+                <span>Continuous Learning</span>
+                <span>Adaptability</span>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- CAREER OBJECTIVE -->
+
+    <section class="section" aria-labelledby="career-title">
+
+        <div class="container">
+
+            <article class="career-card">
+
+                <span class="tag">My Vision</span>
+
+                <h2 id="career-title">
+                    Building Technology for
+                    <span class="gradient-text">Tomorrow.</span>
+                </h2>
+
+                <p>
+                    My career goal is to become a skilled
+                    software developer and AI-driven
+                    technology professional who builds
+                    meaningful, scalable and impactful
+                    digital solutions.
+
+                    I believe in continuous learning,
+                    practical implementation and using
+                    technology to create a better future.
+                </p>
+
+            </article>
+
+        </div>
+    </section>
+
+</main>
+
+<footer>
+
+    <p>
+        Designed & Developed by
+        <a href="skills.html">Vinothkumar C</a>
+    </p>
+
+    <p>© 2026 All Rights Reserved.</p>
+
+</footer>
+
+</body>
+</html>
